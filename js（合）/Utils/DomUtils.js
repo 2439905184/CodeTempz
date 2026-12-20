@@ -11,9 +11,9 @@ class DomUtils
     /**获取子节点在父节点的位置
      *@param parent 父节点
       @param child 当前子节点  */ 
-    getChildIndex(parent, child)
+    getChildIndex (parent, child)
     {
-        Array.prototype.indexOf.call(parent.children, child);
+        return Array.prototype.indexOf.call(parent.children, child);
     }
     /**
      * @param root ol或者li
