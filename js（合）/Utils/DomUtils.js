@@ -1,7 +1,7 @@
 class DomUtils
 {
-    // 清除Dom元素的所有子节点
-    clearDomChild (OlDom)
+    // 清除所有子节点
+    clearChildren (OlDom)
     {
         if (OlDom.hasChildNodes)
         {
